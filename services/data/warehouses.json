@@ -1,0 +1,14 @@
+[
+  {
+    "id": "warehouse-1",
+    "name": "Almacén Principal",
+    "location": "Zona Industrial Norte",
+    "manager": "Roberto Silva"
+  },
+  {
+    "id": "warehouse-2",
+    "name": "Almacén Secundario",
+    "location": "Zona Industrial Sur",
+    "manager": "Patricia López"
+  }
+]

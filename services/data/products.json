@@ -1,0 +1,66 @@
+[
+  {
+    "id": "prod-1",
+    "name": "Camiseta Básica Algodón",
+    "description": "Camiseta básica de algodón 100%, perfecta para uso diario",
+    "price": 25000,
+    "categoryId": "cat-1",
+    "images": ["/placeholder.svg?height=400&width=400", "/placeholder.svg?height=400&width=400"],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": ["Blanco", "Negro", "Gris", "Azul marino"],
+    "stock": 150,
+    "createdAt": "2024-01-20T10:00:00Z",
+    "updatedAt": "2024-01-20T10:00:00Z"
+  },
+  {
+    "id": "prod-2",
+    "name": "Jeans Clásico",
+    "description": "Jeans de corte clásico, tela denim resistente",
+    "price": 85000,
+    "categoryId": "cat-2",
+    "images": ["/placeholder.svg?height=400&width=400", "/placeholder.svg?height=400&width=400"],
+    "sizes": ["28", "30", "32", "34", "36", "38"],
+    "colors": ["Azul", "Negro", "Gris oscuro"],
+    "stock": 75,
+    "createdAt": "2024-01-20T10:00:00Z",
+    "updatedAt": "2024-01-20T10:00:00Z"
+  },
+  {
+    "id": "prod-3",
+    "name": "Vestido Casual Verano",
+    "description": "Vestido ligero perfecto para el verano",
+    "price": 65000,
+    "categoryId": "cat-3",
+    "images": ["/placeholder.svg?height=400&width=400", "/placeholder.svg?height=400&width=400"],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": ["Floral", "Azul cielo", "Rosa", "Blanco"],
+    "stock": 45,
+    "createdAt": "2024-01-20T10:00:00Z",
+    "updatedAt": "2024-01-20T10:00:00Z"
+  },
+  {
+    "id": "prod-4",
+    "name": "Chaqueta Deportiva",
+    "description": "Chaqueta deportiva resistente al viento",
+    "price": 120000,
+    "categoryId": "cat-4",
+    "images": ["/placeholder.svg?height=400&width=400", "/placeholder.svg?height=400&width=400"],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": ["Negro", "Azul", "Rojo", "Gris"],
+    "stock": 30,
+    "createdAt": "2024-01-20T10:00:00Z",
+    "updatedAt": "2024-01-20T10:00:00Z"
+  },
+  {
+    "id": "prod-5",
+    "name": "Mochila Urbana",
+    "description": "Mochila resistente para uso diario",
+    "price": 55000,
+    "categoryId": "cat-5",
+    "images": ["/placeholder.svg?height=400&width=400", "/placeholder.svg?height=400&width=400"],
+    "colors": ["Negro", "Gris", "Azul marino"],
+    "stock": 25,
+    "createdAt": "2024-01-20T10:00:00Z",
+    "updatedAt": "2024-01-20T10:00:00Z"
+  }
+]

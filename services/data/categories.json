@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cat-1",
+    "name": "Camisetas",
+    "description": "Camisetas casuales y deportivas",
+    "createdAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "cat-2",
+    "name": "Pantalones",
+    "description": "Pantalones casuales, formales y deportivos",
+    "createdAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "cat-3",
+    "name": "Vestidos",
+    "description": "Vestidos casuales y formales",
+    "createdAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "cat-4",
+    "name": "Chaquetas",
+    "description": "Chaquetas y abrigos",
+    "createdAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "cat-5",
+    "name": "Accesorios",
+    "description": "Mochilas, cinturones y otros accesorios",
+    "createdAt": "2024-01-15T10:00:00Z"
+  }
+]

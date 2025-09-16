@@ -1,0 +1,23 @@
+[
+  {
+    "id": "branch-1",
+    "name": "Sucursal Centro",
+    "address": "Calle 10 #15-20, Centro",
+    "manager": "María González",
+    "phone": "+57 300 123 4567"
+  },
+  {
+    "id": "branch-2",
+    "name": "Sucursal Norte",
+    "address": "Carrera 15 #85-30, Zona Norte",
+    "manager": "Carlos Rodríguez",
+    "phone": "+57 300 234 5678"
+  },
+  {
+    "id": "branch-3",
+    "name": "Sucursal Sur",
+    "address": "Avenida 68 #45-12, Zona Sur",
+    "manager": "Ana Martínez",
+    "phone": "+57 300 345 6789"
+  }
+]
